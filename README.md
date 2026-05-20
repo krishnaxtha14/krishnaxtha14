@@ -36,7 +36,7 @@ I believe great design is more than beauty — it's about emotion, clarity, and 
 - 🎯 Specializing in: Brand Identity, Typography & Visual Communication
 - 💡 Always exploring: Emerging design trends, tools & techniques
 - 🌍 Open to: Freelance projects & creative collaborations
-- 📬 Reach me: **its_notkrishna** on Instagram
+- 📬 Reach me: **it_waskrishna** on Instagram
 
 <br clear="right"/>
 
