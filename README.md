@@ -1,17 +1,17 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shree%20Krishna%20Shrestha&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Creative%20Graphic%20Designer%20%7C%20Visual%20Storyteller%20%7C%20Brand%20Identity%20Expert&descAlignY=55&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shree%20Krishna%20Shrestha&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Creative%20Graphic%20Designer%20%7C%20Visual%20Storyteller%20&descAlignY=55&descSize=16"/>
 
 <!-- Animated Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=FF6B6B&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=60&lines=%F0%9F%8E%A8+Graphic+Designer;%E2%9C%A8+Brand+Identity+Specialist;%F0%9F%96%8C%EF%B8%8F+Visual+Storyteller;%F0%9F%92%A1+Creative+Problem+Solver;%F0%9F%9A%80+UI+%2F+UX+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=FF6B6B&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=60&lines=%F0%9F%8E%A8+Graphic+Designer;%F0%9F%96%8C%EF%B8%8F+Visual+Storyteller;%F0%9F%92%A1+Creative+Problem+Solver;%F0%9F%9A%80+UI+%2F+UX+Enthusiast" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- Social Badges -->
-[![Instagram](https://img.shields.io/badge/Instagram-its__notkrishna-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/its_notkrishna)
+[![Instagram](https://img.shields.io/badge/Instagram-it_waskrishna-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/it_waskrishna)
 [![Facebook](https://img.shields.io/badge/Facebook-xthakrishna1234-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/xthakrishna1234)
 [![GitHub](https://img.shields.io/badge/GitHub-krishnaxtha14-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishnaxtha14)
 
@@ -33,7 +33,7 @@ I'm **Shree Krishna Shrestha** — a passionate **Graphic Designer** with a shar
 I believe great design is more than beauty — it's about emotion, clarity, and storytelling that connects people to brands in meaningful ways.
 
 - 🖌️ Currently working on: **Buzz** — a bold creative design project
-- 🎯 Specializing in: Brand Identity, Typography & Visual Communication
+- 🎯 Specializing in: Typography & Visual Communication
 - 💡 Always exploring: Emerging design trends, tools & techniques
 - 🌍 Open to: Freelance projects & creative collaborations
 - 📬 Reach me: **it_waskrishna** on Instagram
@@ -63,11 +63,11 @@ I believe great design is more than beauty — it's about emotion, clarity, and 
 
 <div align="center">
 
-| 🏷️ Brand Identity | 📐 Print Design | 📱 Digital Design |
-|:-:|:-:|:-:|
-| Logo Design | Posters & Brochures | Social Media Graphics |
-| Brand Guidelines | Packaging Design | Web Banners & UI |
-| Visual Identity Systems | Business Cards | Motion Graphics |
+| 🖨️ Print Design | 🗓️ Digital Design |
+|:-:|:-:|
+| Posters & Brochures | Social Media Graphics |
+| Packaging Design | Web Banners & UI |
+| Business Cards | Motion Graphics |
 
 </div>
 
